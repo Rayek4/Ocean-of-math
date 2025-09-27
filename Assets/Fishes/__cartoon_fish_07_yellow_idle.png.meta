@@ -1,0 +1,635 @@
+fileFormatVersion: 2
+guid: 0b42edbae95475e4b9ddaccb956d468c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5594371263468314539
+    second: __cartoon_fish_07_yellow_idle_0
+  - first:
+      213: -4082865839615823772
+    second: __cartoon_fish_07_yellow_idle_1
+  - first:
+      213: 640742011949925508
+    second: __cartoon_fish_07_yellow_idle_2
+  - first:
+      213: -7052856698011929635
+    second: __cartoon_fish_07_yellow_idle_3
+  - first:
+      213: 4618776605165883039
+    second: __cartoon_fish_07_yellow_idle_4
+  - first:
+      213: 5781509938906995979
+    second: __cartoon_fish_07_yellow_idle_5
+  - first:
+      213: -1440629760051585815
+    second: __cartoon_fish_07_yellow_idle_6
+  - first:
+      213: 3082776212759824847
+    second: __cartoon_fish_07_yellow_idle_7
+  - first:
+      213: -3988462015497442800
+    second: __cartoon_fish_07_yellow_idle_8
+  - first:
+      213: -3156470712504248117
+    second: __cartoon_fish_07_yellow_idle_9
+  - first:
+      213: 8171793842836378302
+    second: __cartoon_fish_07_yellow_idle_10
+  - first:
+      213: 755781638067176576
+    second: __cartoon_fish_07_yellow_idle_11
+  - first:
+      213: -2833886388284194071
+    second: __cartoon_fish_07_yellow_idle_12
+  - first:
+      213: 7907254563732546311
+    second: __cartoon_fish_07_yellow_idle_13
+  - first:
+      213: 4847370936767570531
+    second: __cartoon_fish_07_yellow_idle_14
+  - first:
+      213: -8265572846124865974
+    second: __cartoon_fish_07_yellow_idle_15
+  - first:
+      213: -4286148507667936272
+    second: __cartoon_fish_07_yellow_idle_16
+  - first:
+      213: 7869057362397157620
+    second: __cartoon_fish_07_yellow_idle_17
+  - first:
+      213: -463497670960574236
+    second: __cartoon_fish_07_yellow_idle_18
+  - first:
+      213: 9079052093576467938
+    second: __cartoon_fish_07_yellow_idle_19
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_0
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1561
+        width: 436
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baf9eac160333ad40800000000000000
+      internalID: 5594371263468314539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_1
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 1561
+        width: 436
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4603f1c962fb657c0800000000000000
+      internalID: -4082865839615823772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_2
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1561
+        width: 436
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 484c1fe077f54e800800000000000000
+      internalID: 640742011949925508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_3
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1562
+        width: 435
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd3b34763383f1e90800000000000000
+      internalID: -7052856698011929635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_4
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1172
+        width: 434
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9e0ccfd9d0391040800000000000000
+      internalID: 4618776605165883039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_5
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1172
+        width: 435
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0d11fd58ac0c3050800000000000000
+      internalID: 5781509938906995979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 1172
+        width: 434
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ecd443bddad10ce0800000000000000
+      internalID: -1440629760051585815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 1173
+        width: 434
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc9c29bd1a838ca20800000000000000
+      internalID: 3082776212759824847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 783
+        width: 433
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01ae22ebde226a8c0800000000000000
+      internalID: -3988462015497442800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_9
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 783
+        width: 432
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc892455c96f134d0800000000000000
+      internalID: -3156470712504248117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_10
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 783
+        width: 432
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb29cfb343b086170800000000000000
+      internalID: 8171793842836378302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_11
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 783
+        width: 432
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 084c1c045631d7a00800000000000000
+      internalID: 755781638067176576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 393
+        width: 433
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e2818c28530ca8d0800000000000000
+      internalID: -2833886388284194071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_13
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 393
+        width: 434
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7036ddb91263cbd60800000000000000
+      internalID: 7907254563732546311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 392
+        width: 434
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 362659c3f22554340800000000000000
+      internalID: 4847370936767570531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 392
+        width: 435
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a46ec911a49ca4d80800000000000000
+      internalID: -8265572846124865974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_16
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 2
+        width: 434
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fbc1e924aa8484c0800000000000000
+      internalID: -4286148507667936272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_17
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 2
+        width: 435
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f8dad2aaf1843d60800000000000000
+      internalID: 7869057362397157620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_18
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1
+        width: 436
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e09c20f2535199f0800000000000000
+      internalID: -463497670960574236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_07_yellow_idle_19
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1
+        width: 436
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e554e6b6c54ffd70800000000000000
+      internalID: 9079052093576467938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __cartoon_fish_07_yellow_idle_1: -4082865839615823772
+      __cartoon_fish_07_yellow_idle_6: -1440629760051585815
+      __cartoon_fish_07_yellow_idle_10: 8171793842836378302
+      __cartoon_fish_07_yellow_idle_18: -463497670960574236
+      __cartoon_fish_07_yellow_idle_13: 7907254563732546311
+      __cartoon_fish_07_yellow_idle_14: 4847370936767570531
+      __cartoon_fish_07_yellow_idle_9: -3156470712504248117
+      __cartoon_fish_07_yellow_idle_15: -8265572846124865974
+      __cartoon_fish_07_yellow_idle_4: 4618776605165883039
+      __cartoon_fish_07_yellow_idle_16: -4286148507667936272
+      __cartoon_fish_07_yellow_idle_0: 5594371263468314539
+      __cartoon_fish_07_yellow_idle_19: 9079052093576467938
+      __cartoon_fish_07_yellow_idle_7: 3082776212759824847
+      __cartoon_fish_07_yellow_idle_11: 755781638067176576
+      __cartoon_fish_07_yellow_idle_8: -3988462015497442800
+      __cartoon_fish_07_yellow_idle_5: 5781509938906995979
+      __cartoon_fish_07_yellow_idle_12: -2833886388284194071
+      __cartoon_fish_07_yellow_idle_3: -7052856698011929635
+      __cartoon_fish_07_yellow_idle_17: 7869057362397157620
+      __cartoon_fish_07_yellow_idle_2: 640742011949925508
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 6ae1b4a9b1475144d857b2a18f21cecd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5610797342831370268
+    second: __purple_angler_fish_swim_snapping_0
+  - first:
+      213: 7164408845784796284
+    second: __purple_angler_fish_swim_snapping_1
+  - first:
+      213: 6473056235794160082
+    second: __purple_angler_fish_swim_snapping_2
+  - first:
+      213: -5641672899512490860
+    second: __purple_angler_fish_swim_snapping_3
+  - first:
+      213: 1038531374027676889
+    second: __purple_angler_fish_swim_snapping_4
+  - first:
+      213: 7556941747669035168
+    second: __purple_angler_fish_swim_snapping_5
+  - first:
+      213: -4415136246530571081
+    second: __purple_angler_fish_swim_snapping_6
+  - first:
+      213: 8204456669959801733
+    second: __purple_angler_fish_swim_snapping_7
+  - first:
+      213: 6351374514190043147
+    second: __purple_angler_fish_swim_snapping_8
+  - first:
+      213: -642483659802226003
+    second: __purple_angler_fish_swim_snapping_9
+  - first:
+      213: 7625220293068196688
+    second: __purple_angler_fish_swim_snapping_10
+  - first:
+      213: 406941137346005772
+    second: __purple_angler_fish_swim_snapping_11
+  - first:
+      213: 2678709865723272068
+    second: __purple_angler_fish_swim_snapping_12
+  - first:
+      213: -6607008477956920149
+    second: __purple_angler_fish_swim_snapping_13
+  - first:
+      213: -2621329480157910561
+    second: __purple_angler_fish_swim_snapping_14
+  - first:
+      213: 3047175061902042797
+    second: __purple_angler_fish_swim_snapping_15
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1458
+        width: 624
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c106b2eb47e8ddd40800000000000000
+      internalID: 5610797342831370268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_1
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1445
+        width: 614
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7c4ba6f2e71d6360800000000000000
+      internalID: 7164408845784796284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_2
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 1432
+        width: 603
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d953a9c95ae4d950800000000000000
+      internalID: 6473056235794160082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_3
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 1420
+        width: 594
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4942c958360c4b1b0800000000000000
+      internalID: -5641672899512490860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 959
+        width: 588
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dc940548ca996e00800000000000000
+      internalID: 1038531374027676889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_5
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 969
+        width: 578
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a8e12a2b76afd860800000000000000
+      internalID: 7556941747669035168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_6
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 981
+        width: 572
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b40896e9f84ab2c0800000000000000
+      internalID: -4415136246530571081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_7
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 994
+        width: 577
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58bc90c4fd51cd170800000000000000
+      internalID: 8204456669959801733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 556
+        width: 591
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0844c9387d942850800000000000000
+      internalID: 6351374514190043147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_9
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 545
+        width: 607
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2de73f3807517f0800000000000000
+      internalID: -642483659802226003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_10
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 531
+        width: 618
+        height: 359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05b0e66d47932d960800000000000000
+      internalID: 7625220293068196688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_11
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 519
+        width: 613
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0b8000feceb5a500800000000000000
+      internalID: 406941137346005772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 59
+        width: 603
+        height: 380
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48b15c23e60bc2520800000000000000
+      internalID: 2678709865723272068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_13
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 65
+        width: 597
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bac22637bc03f44a0800000000000000
+      internalID: -6607008477956920149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_14
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 77
+        width: 584
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd9ade7e9ba2f9bd0800000000000000
+      internalID: -2621329480157910561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __purple_angler_fish_swim_snapping_15
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 91
+        width: 596
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da6a91df29db94a20800000000000000
+      internalID: 3047175061902042797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __purple_angler_fish_swim_snapping_1: 7164408845784796284
+      __purple_angler_fish_swim_snapping_10: 7625220293068196688
+      __purple_angler_fish_swim_snapping_3: -5641672899512490860
+      __purple_angler_fish_swim_snapping_11: 406941137346005772
+      __purple_angler_fish_swim_snapping_9: -642483659802226003
+      __purple_angler_fish_swim_snapping_2: 6473056235794160082
+      __purple_angler_fish_swim_snapping_0: 5610797342831370268
+      __purple_angler_fish_swim_snapping_7: 8204456669959801733
+      __purple_angler_fish_swim_snapping_5: 7556941747669035168
+      __purple_angler_fish_swim_snapping_8: 6351374514190043147
+      __purple_angler_fish_swim_snapping_4: 1038531374027676889
+      __purple_angler_fish_swim_snapping_12: 2678709865723272068
+      __purple_angler_fish_swim_snapping_15: 3047175061902042797
+      __purple_angler_fish_swim_snapping_6: -4415136246530571081
+      __purple_angler_fish_swim_snapping_13: -6607008477956920149
+      __purple_angler_fish_swim_snapping_14: -2621329480157910561
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,635 @@
+fileFormatVersion: 2
+guid: f41a676fdfb325c4295afa7abecd9f87
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1230002545448459344
+    second: __dark_blue_shark_idle_0
+  - first:
+      213: -6371633813055372903
+    second: __dark_blue_shark_idle_1
+  - first:
+      213: -6507688298223488754
+    second: __dark_blue_shark_idle_2
+  - first:
+      213: 4752890407460147087
+    second: __dark_blue_shark_idle_3
+  - first:
+      213: 7463212878437088274
+    second: __dark_blue_shark_idle_4
+  - first:
+      213: 476702403717057198
+    second: __dark_blue_shark_idle_5
+  - first:
+      213: 3423516780339224724
+    second: __dark_blue_shark_idle_6
+  - first:
+      213: -7971901166797013291
+    second: __dark_blue_shark_idle_7
+  - first:
+      213: 2206807209512406289
+    second: __dark_blue_shark_idle_8
+  - first:
+      213: 1213146961823861513
+    second: __dark_blue_shark_idle_9
+  - first:
+      213: 7765990528103632283
+    second: __dark_blue_shark_idle_10
+  - first:
+      213: -4295265868153519840
+    second: __dark_blue_shark_idle_11
+  - first:
+      213: -6546108190518740487
+    second: __dark_blue_shark_idle_12
+  - first:
+      213: 2315156013283363461
+    second: __dark_blue_shark_idle_13
+  - first:
+      213: -6389373310793073915
+    second: __dark_blue_shark_idle_14
+  - first:
+      213: 6324790867030100419
+    second: __dark_blue_shark_idle_15
+  - first:
+      213: -6105952495326333255
+    second: __dark_blue_shark_idle_16
+  - first:
+      213: 2228699368803448828
+    second: __dark_blue_shark_idle_17
+  - first:
+      213: -5833622857014927325
+    second: __dark_blue_shark_idle_18
+  - first:
+      213: 4522897916987921653
+    second: __dark_blue_shark_idle_19
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1494
+        width: 610
+        height: 363
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05c184a5cc8d11110800000000000000
+      internalID: 1230002545448459344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_1
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1495
+        width: 612
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99187fd2ec86397a0800000000000000
+      internalID: -6371633813055372903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_2
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 1496
+        width: 611
+        height: 361
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e013c63d8fb00b5a0800000000000000
+      internalID: -6507688298223488754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_3
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 1496
+        width: 610
+        height: 361
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8f0609c4a8a5f140800000000000000
+      internalID: 4752890407460147087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1123
+        width: 606
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21cfc563298a29760800000000000000
+      internalID: 7463212878437088274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_5
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1123
+        width: 607
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaa412d7f469d9600800000000000000
+      internalID: 476702403717057198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 1123
+        width: 606
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49065b68f56c28f20800000000000000
+      internalID: 3423516780339224724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 1123
+        width: 610
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5deba80302e1e5190800000000000000
+      internalID: -7971901166797013291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 751
+        width: 603
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11d02c2077720ae10800000000000000
+      internalID: 2206807209512406289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_9
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 751
+        width: 603
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90b0bd7fbb6f5d010800000000000000
+      internalID: 1213146961823861513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_10
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 751
+        width: 602
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9d4aa44d3756cb60800000000000000
+      internalID: 7765990528103632283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_11
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 751
+        width: 610
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02189d043762464c0800000000000000
+      internalID: -4295265868153519840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 379
+        width: 603
+        height: 363
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f9fad2984d8725a0800000000000000
+      internalID: -6546108190518740487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_13
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 379
+        width: 606
+        height: 363
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58a4d5bb026112020800000000000000
+      internalID: 2315156013283363461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 379
+        width: 606
+        height: 363
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50b31d083d26457a0800000000000000
+      internalID: -6389373310793073915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 379
+        width: 610
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c9c6fb88cb26c750800000000000000
+      internalID: 6324790867030100419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 606
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b6f9a46e8c434ba0800000000000000
+      internalID: -6105952495326333255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_17
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 8
+        width: 609
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf7baac844eedee10800000000000000
+      internalID: 2228699368803448828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_18
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 8
+        width: 611
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 320a60e5beeca0fa0800000000000000
+      internalID: -5833622857014927325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_idle_19
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 7
+        width: 610
+        height: 363
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f45b6131bf84ce30800000000000000
+      internalID: 4522897916987921653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __dark_blue_shark_idle_8: 2206807209512406289
+      __dark_blue_shark_idle_18: -5833622857014927325
+      __dark_blue_shark_idle_5: 476702403717057198
+      __dark_blue_shark_idle_2: -6507688298223488754
+      __dark_blue_shark_idle_6: 3423516780339224724
+      __dark_blue_shark_idle_13: 2315156013283363461
+      __dark_blue_shark_idle_1: -6371633813055372903
+      __dark_blue_shark_idle_4: 7463212878437088274
+      __dark_blue_shark_idle_0: 1230002545448459344
+      __dark_blue_shark_idle_7: -7971901166797013291
+      __dark_blue_shark_idle_9: 1213146961823861513
+      __dark_blue_shark_idle_3: 4752890407460147087
+      __dark_blue_shark_idle_14: -6389373310793073915
+      __dark_blue_shark_idle_12: -6546108190518740487
+      __dark_blue_shark_idle_19: 4522897916987921653
+      __dark_blue_shark_idle_11: -4295265868153519840
+      __dark_blue_shark_idle_15: 6324790867030100419
+      __dark_blue_shark_idle_17: 2228699368803448828
+      __dark_blue_shark_idle_16: -6105952495326333255
+      __dark_blue_shark_idle_10: 7765990528103632283
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

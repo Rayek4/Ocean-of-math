@@ -1,0 +1,580 @@
+fileFormatVersion: 2
+guid: a6670a36a2c7fb44fbe99cb09fbb1bf8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -213106841488447180
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_0
+  - first:
+      213: 9164179156175481459
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_1
+  - first:
+      213: -4987983077655305264
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_2
+  - first:
+      213: 936172008446639003
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_3
+  - first:
+      213: -934538647801414141
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_4
+  - first:
+      213: -8297657911012534038
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_5
+  - first:
+      213: -5417645886640738415
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_6
+  - first:
+      213: 7966714278565231259
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_7
+  - first:
+      213: -6457353262206279808
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_8
+  - first:
+      213: 6072277017028025037
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_9
+  - first:
+      213: 1731501251194251531
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_10
+  - first:
+      213: 5614793767273053200
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_11
+  - first:
+      213: 2092432566417564794
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_12
+  - first:
+      213: 3931604813651313644
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_13
+  - first:
+      213: -2084511053755580872
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_14
+  - first:
+      213: -5138741373355942774
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_0
+  - first:
+      213: 3711409505315867837
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_1
+  - first:
+      213: -2366497379021499584
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_2
+  - first:
+      213: -8335499819492445287
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_3
+  - first:
+      213: 4917933144677675495
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_4
+  - first:
+      213: 8699603107102737713
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_5
+  - first:
+      213: -6754691077155408438
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_6
+  - first:
+      213: -1964741486586132820
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_7
+  - first:
+      213: 4713616704523280472
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_8
+  - first:
+      213: 364239722951668244
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_9
+  - first:
+      213: -523472455869907372
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_10
+  - first:
+      213: 4522224764177251608
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_11
+  - first:
+      213: -6269528134764226406
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_12
+  - first:
+      213: -1252869955168237565
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_13
+  - first:
+      213: -4957970601982191451
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_14
+  - first:
+      213: -6115546169363459683
+    second: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_15
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1689
+        width: 1193
+        height: 515
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8c148872f58fa8b0800000000000000
+      internalID: -213106841488447180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_1
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 1696
+        width: 1193
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbc4c5cf743918330800000000000000
+      internalID: 9164179156175481459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_2
+      rect:
+        serializedVersion: 2
+        x: 2388
+        y: 1703
+        width: 1193
+        height: 501
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 043d7890c23882fd0800000000000000
+      internalID: -4987983077655305264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_3
+      rect:
+        serializedVersion: 2
+        x: 3579
+        y: 1710
+        width: 1193
+        height: 494
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 993f1d9d31b525c80800000000000000
+      internalID: 936172008446639003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_5
+      rect:
+        serializedVersion: 2
+        x: 2386
+        y: 1169
+        width: 1193
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1354eb5fee23bb870800000000000000
+      internalID: -8297657911012534038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_6
+      rect:
+        serializedVersion: 2
+        x: 3577
+        y: 1176
+        width: 1195
+        height: 464
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac5b6a2d0448242a0800000000000000
+      internalID: -5417645886640738415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 622
+        width: 1191
+        height: 457
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca68f801706dbb4e0800000000000000
+      internalID: 7966714278565231259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_8
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 615
+        width: 1193
+        height: 464
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85025704b612a6140800000000000000
+      internalID: -6457353262206279808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_9
+      rect:
+        serializedVersion: 2
+        x: 2386
+        y: 608
+        width: 1193
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 412fe93291a0e0500800000000000000
+      internalID: 6072277017028025037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_10
+      rect:
+        serializedVersion: 2
+        x: 3579
+        y: 599
+        width: 1193
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45e3c2a23904cb8f0800000000000000
+      internalID: 1731501251194251531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 30
+        width: 1193
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81d7247967b22ce30800000000000000
+      internalID: 5614793767273053200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_12
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 23
+        width: 1193
+        height: 494
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a989f0af0692ef8a0800000000000000
+      internalID: 2092432566417564794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_13
+      rect:
+        serializedVersion: 2
+        x: 2388
+        y: 16
+        width: 1193
+        height: 501
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 308007ce969ec9ee0800000000000000
+      internalID: 3931604813651313644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_14
+      rect:
+        serializedVersion: 2
+        x: 3581
+        y: 9
+        width: 1191
+        height: 510
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a895068100c13bb0800000000000000
+      internalID: -2084511053755580872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1132
+        width: 1193
+        height: 515
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e1f1a58322004440800000000000000
+      internalID: -934538647801414141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_15
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 1132
+        width: 1193
+        height: 515
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9117971927312ba0800000000000000
+      internalID: -6115546169363459683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_10: 1731501251194251531
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_1: 9164179156175481459
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_4: -934538647801414141
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_15: -6115546169363459683
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_0: -213106841488447180
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_5: -8297657911012534038
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_7: 7966714278565231259
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_14: -2084511053755580872
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_8: -6457353262206279808
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_12: 2092432566417564794
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_2: -4987983077655305264
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_6: -5417645886640738415
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_13: 3931604813651313644
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_3: 936172008446639003
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_9: 6072277017028025037
+      __light-purple-diver_rest-with-gun_1189px-by-565px-per-frame_11: 5614793767273053200
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

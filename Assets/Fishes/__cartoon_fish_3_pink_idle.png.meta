@@ -1,0 +1,635 @@
+fileFormatVersion: 2
+guid: 5da790d56a2419140937a040979b0f63
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8322873798685814980
+    second: __cartoon_fish_3_pink_idle_0
+  - first:
+      213: 8682459664075622396
+    second: __cartoon_fish_3_pink_idle_1
+  - first:
+      213: -2768137382583915009
+    second: __cartoon_fish_3_pink_idle_2
+  - first:
+      213: -6652224021083092484
+    second: __cartoon_fish_3_pink_idle_3
+  - first:
+      213: 4546956875706995375
+    second: __cartoon_fish_3_pink_idle_4
+  - first:
+      213: 6731731516261949288
+    second: __cartoon_fish_3_pink_idle_5
+  - first:
+      213: -4380527863704269415
+    second: __cartoon_fish_3_pink_idle_6
+  - first:
+      213: -7278322024994135874
+    second: __cartoon_fish_3_pink_idle_7
+  - first:
+      213: 5470332423319928144
+    second: __cartoon_fish_3_pink_idle_8
+  - first:
+      213: -4090585677460377888
+    second: __cartoon_fish_3_pink_idle_9
+  - first:
+      213: 6816216484691503877
+    second: __cartoon_fish_3_pink_idle_10
+  - first:
+      213: 7633389602769334915
+    second: __cartoon_fish_3_pink_idle_11
+  - first:
+      213: -7002266138268751651
+    second: __cartoon_fish_3_pink_idle_12
+  - first:
+      213: 6796562948252307489
+    second: __cartoon_fish_3_pink_idle_13
+  - first:
+      213: -4360656619788620282
+    second: __cartoon_fish_3_pink_idle_14
+  - first:
+      213: 5333606840743192838
+    second: __cartoon_fish_3_pink_idle_15
+  - first:
+      213: -7658934275270759534
+    second: __cartoon_fish_3_pink_idle_16
+  - first:
+      213: 8127765614699435057
+    second: __cartoon_fish_3_pink_idle_17
+  - first:
+      213: -5304933480160240007
+    second: __cartoon_fish_3_pink_idle_18
+  - first:
+      213: 8530104175200106171
+    second: __cartoon_fish_3_pink_idle_19
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2335
+        width: 589
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3f0de660663f7c80800000000000000
+      internalID: -8322873798685814980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_1
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 2336
+        width: 587
+        height: 413
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf782e5101b4e7870800000000000000
+      internalID: 8682459664075622396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_2
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 2339
+        width: 587
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffd2b9d77b99599d0800000000000000
+      internalID: -2768137382583915009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_3
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 2338
+        width: 584
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf985017f7d8ea3a0800000000000000
+      internalID: -6652224021083092484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_4
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1789
+        width: 585
+        height: 408
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa2198900390a1f30800000000000000
+      internalID: 4546956875706995375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_5
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1787
+        width: 583
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86f5816d52aeb6d50800000000000000
+      internalID: 6731731516261949288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 1787
+        width: 581
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99dc433fd1d3533c0800000000000000
+      internalID: -4380527863704269415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 1786
+        width: 580
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb0a2533ea43efa90800000000000000
+      internalID: -7278322024994135874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_8
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1235
+        width: 579
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05d394f1b568aeb40800000000000000
+      internalID: 5470332423319928144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_9
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1235
+        width: 579
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ee6cabcff15b37c0800000000000000
+      internalID: -4090585677460377888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_10
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 1235
+        width: 577
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50be23a67c0189e50800000000000000
+      internalID: 6816216484691503877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_11
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 1235
+        width: 579
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 382f939766f3fe960800000000000000
+      internalID: 7633389602769334915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_12
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 686
+        width: 579
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd8aebdfb04f2de90800000000000000
+      internalID: -7002266138268751651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_13
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 686
+        width: 580
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1201920edfd325e50800000000000000
+      internalID: 6796562948252307489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 688
+        width: 581
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60e2b0678e5db73c0800000000000000
+      internalID: -4360656619788620282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 688
+        width: 583
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 609671ab927c40a40800000000000000
+      internalID: 5333606840743192838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_16
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 138
+        width: 585
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29b2c6cfadff5b590800000000000000
+      internalID: -7658934275270759534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_17
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 138
+        width: 584
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1345bc983cf9bc070800000000000000
+      internalID: 8127765614699435057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_18
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 140
+        width: 587
+        height: 408
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97ed8f54b171166b0800000000000000
+      internalID: -5304933480160240007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_pink_idle_19
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 137
+        width: 587
+        height: 412
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb6f0eb8d84016670800000000000000
+      internalID: 8530104175200106171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __cartoon_fish_3_pink_idle_11: 7633389602769334915
+      __cartoon_fish_3_pink_idle_3: -6652224021083092484
+      __cartoon_fish_3_pink_idle_8: 5470332423319928144
+      __cartoon_fish_3_pink_idle_4: 4546956875706995375
+      __cartoon_fish_3_pink_idle_16: -7658934275270759534
+      __cartoon_fish_3_pink_idle_18: -5304933480160240007
+      __cartoon_fish_3_pink_idle_17: 8127765614699435057
+      __cartoon_fish_3_pink_idle_14: -4360656619788620282
+      __cartoon_fish_3_pink_idle_2: -2768137382583915009
+      __cartoon_fish_3_pink_idle_15: 5333606840743192838
+      __cartoon_fish_3_pink_idle_0: -8322873798685814980
+      __cartoon_fish_3_pink_idle_13: 6796562948252307489
+      __cartoon_fish_3_pink_idle_1: 8682459664075622396
+      __cartoon_fish_3_pink_idle_10: 6816216484691503877
+      __cartoon_fish_3_pink_idle_19: 8530104175200106171
+      __cartoon_fish_3_pink_idle_12: -7002266138268751651
+      __cartoon_fish_3_pink_idle_6: -4380527863704269415
+      __cartoon_fish_3_pink_idle_7: -7278322024994135874
+      __cartoon_fish_3_pink_idle_9: -4090585677460377888
+      __cartoon_fish_3_pink_idle_5: 6731731516261949288
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

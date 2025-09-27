@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu-game.unity
+    guid: 0a97547736da3904d8712cb2d5756d04
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: 624f5883a752c41439c6065fa79716bc
+  - enabled: 1
+    path: Assets/Scenes/Level3.unity
+    guid: 86116cffb8b1b4d42b73b791b1eecbbc
+  - enabled: 1
+    path: Assets/Scenes/Level4.unity
+    guid: 99aef93d514962c4d8902687771570fe
+  - enabled: 1
+    path: Assets/Scenes/Level5.unity
+    guid: 6e057839d093f62418db284d401ddd9b
+  - enabled: 1
+    path: Assets/Scenes/Level6.unity
+    guid: eecb5ba28e7f81f4f8058c54595b1b1b
+  - enabled: 1
+    path: Assets/Scenes/Level7.unity
+    guid: f8df21301e6a6f643846f9bdb5921ddf
+  - enabled: 1
+    path: Assets/Scenes/Level8.unity
+    guid: 756bcf84e8d2fa24e8a7564ab1e4ee21
+  - enabled: 1
+    path: Assets/Scenes/Level9.unity
+    guid: 87a712b5133d55348a904fe62ce88002
+  - enabled: 1
+    path: Assets/Scenes/Level10.unity
+    guid: 7c6ba40068e38eb47acef977a20666ee
+  - enabled: 1
+    path: Assets/Scenes/Level11.unity
+    guid: 327414c70e67bf0418f9815357efdea1
+  - enabled: 1
+    path: Assets/Scenes/Level12.unity
+    guid: 45fc775818b79d44592a2b9e369c1a19
+  - enabled: 1
+    path: Assets/Scenes/Level13.unity
+    guid: a668fe81776ebc44eb8709e75014201d
+  - enabled: 1
+    path: Assets/Scenes/Level14.unity
+    guid: 41b71970f046f714f88b8e6f6b2073fe
+  - enabled: 1
+    path: Assets/Scenes/Level15.unity
+    guid: d0a2ab4c4c7e2af4e8ff6e5dbaacca60
+  - enabled: 1
+    path: Assets/Scenes/Level16.unity
+    guid: 44a1669dd54400a449473a430d6e8d48
+  - enabled: 1
+    path: Assets/Scenes/Level17.unity
+    guid: 7c66e3766770cb24d96c37c27bec6251
+  - enabled: 1
+    path: Assets/Scenes/Level18.unity
+    guid: 3f673163b5798684bbb3d30b094fbcb8
+  - enabled: 1
+    path: Assets/Scenes/Level19.unity
+    guid: 498b686f2d4a7054c8d7c26faa11db18
+  - enabled: 1
+    path: Assets/Scenes/Level20.unity
+    guid: 8ae3a840c40bfe54c9c2b0fa5bfa86c8
+  - enabled: 1
+    path: Assets/Scenes/End.unity
+    guid: f9c83ab0501a579429621891804778df
+  m_configObjects: {}

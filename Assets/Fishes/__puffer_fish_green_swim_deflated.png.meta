@@ -1,0 +1,435 @@
+fileFormatVersion: 2
+guid: 94b747502c551af49928aa25c60e7945
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 656845301151272909
+    second: __puffer_fish_green_swim_deflated_0
+  - first:
+      213: -4739352099540771563
+    second: __puffer_fish_green_swim_deflated_1
+  - first:
+      213: -1463802110438253529
+    second: __puffer_fish_green_swim_deflated_2
+  - first:
+      213: -1294894433844491925
+    second: __puffer_fish_green_swim_deflated_3
+  - first:
+      213: 178859846117945368
+    second: __puffer_fish_green_swim_deflated_4
+  - first:
+      213: -5494310299089082037
+    second: __puffer_fish_green_swim_deflated_5
+  - first:
+      213: -5357301025683604997
+    second: __puffer_fish_green_swim_deflated_6
+  - first:
+      213: 8189175398812022357
+    second: __puffer_fish_green_swim_deflated_7
+  - first:
+      213: 2623970256196866738
+    second: __puffer_fish_green_swim_deflated_8
+  - first:
+      213: -5102671283556726196
+    second: __puffer_fish_green_swim_deflated_9
+  - first:
+      213: -5869638058184276481
+    second: __puffer_fish_green_swim_deflated_10
+  - first:
+      213: -2386511269430632644
+    second: __puffer_fish_green_swim_deflated_11
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __puffer_fish_green_swim_deflated_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1526
+        width: 708
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcf818f32559d1900800000000000000
+      internalID: 656845301151272909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_swim_deflated_1
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 1524
+        width: 701
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51dde5920607a3eb0800000000000000
+      internalID: -4739352099540771563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_swim_deflated_2
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 1523
+        width: 689
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72c5cd17cb78fabe0800000000000000
+      internalID: -1463802110438253529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_swim_deflated_3
+      rect:
+        serializedVersion: 2
+        x: 2179
+        y: 1522
+        width: 729
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6981118f5c970ee0800000000000000
+      internalID: -1294894433844491925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_swim_deflated_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 831
+        width: 665
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 810f07815107b7200800000000000000
+      internalID: 178859846117945368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_swim_deflated_5
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 830
+        width: 656
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b496601a4e940c3b0800000000000000
+      internalID: -5494310299089082037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_swim_deflated_6
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 829
+        width: 645
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf9fa41f91b07a5b0800000000000000
+      internalID: -5357301025683604997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_swim_deflated_7
+      rect:
+        serializedVersion: 2
+        x: 2179
+        y: 830
+        width: 729
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 556fe8913abc5a170800000000000000
+      internalID: 8189175398812022357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_swim_deflated_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 140
+        width: 664
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b21ecdab073a6420800000000000000
+      internalID: 2623970256196866738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_swim_deflated_9
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 141
+        width: 677
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4ac302b08baf29b0800000000000000
+      internalID: -5102671283556726196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_swim_deflated_10
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 141
+        width: 687
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff500d5e84bda8ea0800000000000000
+      internalID: -5869638058184276481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_swim_deflated_11
+      rect:
+        serializedVersion: 2
+        x: 2179
+        y: 141
+        width: 729
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3fde1d05a861eed0800000000000000
+      internalID: -2386511269430632644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __puffer_fish_green_swim_deflated_4: 178859846117945368
+      __puffer_fish_green_swim_deflated_1: -4739352099540771563
+      __puffer_fish_green_swim_deflated_9: -5102671283556726196
+      __puffer_fish_green_swim_deflated_8: 2623970256196866738
+      __puffer_fish_green_swim_deflated_11: -2386511269430632644
+      __puffer_fish_green_swim_deflated_2: -1463802110438253529
+      __puffer_fish_green_swim_deflated_0: 656845301151272909
+      __puffer_fish_green_swim_deflated_5: -5494310299089082037
+      __puffer_fish_green_swim_deflated_3: -1294894433844491925
+      __puffer_fish_green_swim_deflated_6: -5357301025683604997
+      __puffer_fish_green_swim_deflated_10: -5869638058184276481
+      __puffer_fish_green_swim_deflated_7: 8189175398812022357
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

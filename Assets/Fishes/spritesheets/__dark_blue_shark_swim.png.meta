@@ -1,0 +1,435 @@
+fileFormatVersion: 2
+guid: 9dfb85da5bec13e44870e3fed9c607dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1056703028685526296
+    second: __dark_blue_shark_swim_0
+  - first:
+      213: 4289275249715788393
+    second: __dark_blue_shark_swim_1
+  - first:
+      213: 141499478287222210
+    second: __dark_blue_shark_swim_2
+  - first:
+      213: -622780355176415848
+    second: __dark_blue_shark_swim_3
+  - first:
+      213: -9052837562277522989
+    second: __dark_blue_shark_swim_4
+  - first:
+      213: -2287645803966746390
+    second: __dark_blue_shark_swim_5
+  - first:
+      213: 8301039201794891135
+    second: __dark_blue_shark_swim_6
+  - first:
+      213: -2926385055222263927
+    second: __dark_blue_shark_swim_7
+  - first:
+      213: -7809086504711460789
+    second: __dark_blue_shark_swim_8
+  - first:
+      213: 2605945491026262196
+    second: __dark_blue_shark_swim_9
+  - first:
+      213: -7057377726207252095
+    second: __dark_blue_shark_swim_10
+  - first:
+      213: -5874506881795901511
+    second: __dark_blue_shark_swim_11
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __dark_blue_shark_swim_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 750
+        width: 610
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81551e15ec92aae00800000000000000
+      internalID: 1056703028685526296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_swim_1
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 750
+        width: 602
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96a3f233d11968b30800000000000000
+      internalID: 4289275249715788393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_swim_2
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 750
+        width: 593
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c5863b9605b6f100800000000000000
+      internalID: 141499478287222210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_swim_3
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 750
+        width: 610
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89d3e9c01907b57f0800000000000000
+      internalID: -622780355176415848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_swim_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 378
+        width: 571
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d1922b733cdd5280800000000000000
+      internalID: -9052837562277522989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_swim_5
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 378
+        width: 562
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae036a20346a040e0800000000000000
+      internalID: -2287645803966746390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_swim_6
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 378
+        width: 552
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7d93995c27333370800000000000000
+      internalID: 8301039201794891135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_swim_7
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 378
+        width: 610
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98f07730c446367d0800000000000000
+      internalID: -2926385055222263927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_swim_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5
+        width: 569
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b486062c23d80a390800000000000000
+      internalID: -7809086504711460789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_swim_9
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 4
+        width: 581
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b8b6a00e9d2a2420800000000000000
+      internalID: 2605945491026262196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_swim_10
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 5
+        width: 592
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 189a9af79582f0e90800000000000000
+      internalID: -7057377726207252095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __dark_blue_shark_swim_11
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 4
+        width: 610
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b7b7ff8d1f897ea0800000000000000
+      internalID: -5874506881795901511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __dark_blue_shark_swim_6: 8301039201794891135
+      __dark_blue_shark_swim_4: -9052837562277522989
+      __dark_blue_shark_swim_1: 4289275249715788393
+      __dark_blue_shark_swim_10: -7057377726207252095
+      __dark_blue_shark_swim_11: -5874506881795901511
+      __dark_blue_shark_swim_3: -622780355176415848
+      __dark_blue_shark_swim_8: -7809086504711460789
+      __dark_blue_shark_swim_0: 1056703028685526296
+      __dark_blue_shark_swim_5: -2287645803966746390
+      __dark_blue_shark_swim_7: -2926385055222263927
+      __dark_blue_shark_swim_2: 141499478287222210
+      __dark_blue_shark_swim_9: 2605945491026262196
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

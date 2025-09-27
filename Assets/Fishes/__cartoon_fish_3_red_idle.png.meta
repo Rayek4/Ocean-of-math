@@ -1,0 +1,591 @@
+fileFormatVersion: 2
+guid: 0e3633952ae5cd0438dfbb66ba41546f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2107602327601107808
+    second: __cartoon_fish_3_red_idle_0
+  - first:
+      213: -2940817124168106285
+    second: __cartoon_fish_3_red_idle_1
+  - first:
+      213: 8357939198395582757
+    second: __cartoon_fish_3_red_idle_2
+  - first:
+      213: -6180684579164724947
+    second: __cartoon_fish_3_red_idle_3
+  - first:
+      213: -1160077926258661880
+    second: __cartoon_fish_3_red_idle_4
+  - first:
+      213: -7823783100115756402
+    second: __cartoon_fish_3_red_idle_5
+  - first:
+      213: -6876246252871413084
+    second: __cartoon_fish_3_red_idle_6
+  - first:
+      213: -1153754722736759009
+    second: __cartoon_fish_3_red_idle_7
+  - first:
+      213: 8343852380972989728
+    second: __cartoon_fish_3_red_idle_8
+  - first:
+      213: 965638449005023137
+    second: __cartoon_fish_3_red_idle_9
+  - first:
+      213: -2282776717626488372
+    second: __cartoon_fish_3_red_idle_10
+  - first:
+      213: -3559720472798877372
+    second: __cartoon_fish_3_red_idle_11
+  - first:
+      213: 212907614009235712
+    second: __cartoon_fish_3_red_idle_12
+  - first:
+      213: 8294122364457618715
+    second: __cartoon_fish_3_red_idle_13
+  - first:
+      213: 7959407083756043075
+    second: __cartoon_fish_3_red_idle_14
+  - first:
+      213: 2440549109354009977
+    second: __cartoon_fish_3_red_idle_15
+  - first:
+      213: 8021109733916750972
+    second: __cartoon_fish_3_red_idle_16
+  - first:
+      213: -4980651080140555652
+    second: __cartoon_fish_3_red_idle_17
+  - first:
+      213: 5845398280398564014
+    second: __cartoon_fish_3_red_idle_18
+  - first:
+      213: -2431556542587454289
+    second: __cartoon_fish_3_red_idle_19
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2334
+        width: 589
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0acac8f79da40c2e0800000000000000
+      internalID: -2107602327601107808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_1
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 2336
+        width: 589
+        height: 413
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3def29c186e1037d0800000000000000
+      internalID: -2940817124168106285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_2
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 2338
+        width: 588
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5298eae2b6d5df370800000000000000
+      internalID: 8357939198395582757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_3
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 2337
+        width: 586
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d21e6263f1cc93aa0800000000000000
+      internalID: -6180684579164724947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_4
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1788
+        width: 585
+        height: 409
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 806a49db54396efe0800000000000000
+      internalID: -1160077926258661880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_5
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1787
+        width: 584
+        height: 410
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8a55edf8b65c6390800000000000000
+      internalID: -7823783100115756402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 1787
+        width: 581
+        height: 410
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a21d75077aa290a0800000000000000
+      internalID: -6876246252871413084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 1785
+        width: 582
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1f9859413a0dffe0800000000000000
+      internalID: -1153754722736759009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_8
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1235
+        width: 580
+        height: 412
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02d313a68815bc370800000000000000
+      internalID: 8343852380972989728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_9
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1235
+        width: 580
+        height: 412
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1af476e9d03a66d00800000000000000
+      internalID: 965638449005023137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_10
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 1235
+        width: 577
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc947548ba2f150e0800000000000000
+      internalID: -2282776717626488372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_11
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 1235
+        width: 580
+        height: 412
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44923271715599ec0800000000000000
+      internalID: -3559720472798877372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_12
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 685
+        width: 580
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0091ffec85664f200800000000000000
+      internalID: 212907614009235712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_13
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 685
+        width: 582
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1d8e19a854aa1370800000000000000
+      internalID: 8294122364457618715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 687
+        width: 581
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34bb10a629e757e60800000000000000
+      internalID: 7959407083756043075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 687
+        width: 584
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97511fffb729ed120800000000000000
+      internalID: 2440549109354009977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_18
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 139
+        width: 588
+        height: 410
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaae5d904c60f1150800000000000000
+      internalID: 5845398280398564014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __cartoon_fish_3_red_idle_19
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 136
+        width: 588
+        height: 414
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fac3ccb1530614ed0800000000000000
+      internalID: -2431556542587454289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __cartoon_fish_3_red_idle_1: -2940817124168106285
+      __cartoon_fish_3_red_idle_5: -7823783100115756402
+      __cartoon_fish_3_red_idle_9: 965638449005023137
+      __cartoon_fish_3_red_idle_0: -2107602327601107808
+      __cartoon_fish_3_red_idle_3: -6180684579164724947
+      __cartoon_fish_3_red_idle_14: 7959407083756043075
+      __cartoon_fish_3_red_idle_4: -1160077926258661880
+      __cartoon_fish_3_red_idle_10: -2282776717626488372
+      __cartoon_fish_3_red_idle_7: -1153754722736759009
+      __cartoon_fish_3_red_idle_2: 8357939198395582757
+      __cartoon_fish_3_red_idle_19: -2431556542587454289
+      __cartoon_fish_3_red_idle_11: -3559720472798877372
+      __cartoon_fish_3_red_idle_15: 2440549109354009977
+      __cartoon_fish_3_red_idle_8: 8343852380972989728
+      __cartoon_fish_3_red_idle_13: 8294122364457618715
+      __cartoon_fish_3_red_idle_18: 5845398280398564014
+      __cartoon_fish_3_red_idle_12: 212907614009235712
+      __cartoon_fish_3_red_idle_6: -6876246252871413084
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

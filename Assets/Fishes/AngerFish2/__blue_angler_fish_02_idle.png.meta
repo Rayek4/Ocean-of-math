@@ -1,0 +1,635 @@
+fileFormatVersion: 2
+guid: cac0e980769713e42b3cf143e11efc60
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4862013709041553504
+    second: __blue_angler_fish_02_idle_0
+  - first:
+      213: 3171084272116870327
+    second: __blue_angler_fish_02_idle_1
+  - first:
+      213: 1985517595646165627
+    second: __blue_angler_fish_02_idle_2
+  - first:
+      213: -3715752309329780082
+    second: __blue_angler_fish_02_idle_3
+  - first:
+      213: -209107485256078963
+    second: __blue_angler_fish_02_idle_4
+  - first:
+      213: -7229004441061523472
+    second: __blue_angler_fish_02_idle_5
+  - first:
+      213: -4856403155441823049
+    second: __blue_angler_fish_02_idle_6
+  - first:
+      213: 7485817047231019059
+    second: __blue_angler_fish_02_idle_7
+  - first:
+      213: 7453251687273284098
+    second: __blue_angler_fish_02_idle_8
+  - first:
+      213: 8990216510984983436
+    second: __blue_angler_fish_02_idle_9
+  - first:
+      213: -2485765536657241484
+    second: __blue_angler_fish_02_idle_10
+  - first:
+      213: -4126856032411248229
+    second: __blue_angler_fish_02_idle_11
+  - first:
+      213: -8622284726652428156
+    second: __blue_angler_fish_02_idle_12
+  - first:
+      213: 4896006037118555946
+    second: __blue_angler_fish_02_idle_13
+  - first:
+      213: -8161151049549860637
+    second: __blue_angler_fish_02_idle_14
+  - first:
+      213: 6382037305707152303
+    second: __blue_angler_fish_02_idle_15
+  - first:
+      213: 345651606343213316
+    second: __blue_angler_fish_02_idle_16
+  - first:
+      213: 1616312891889100786
+    second: __blue_angler_fish_02_idle_17
+  - first:
+      213: 5233750594161615662
+    second: __blue_angler_fish_02_idle_18
+  - first:
+      213: -230099788622512241
+    second: __blue_angler_fish_02_idle_19
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1545
+        width: 506
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 060508455b7597340800000000000000
+      internalID: 4862013709041553504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_1
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 1545
+        width: 506
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bcaa582854f10c20800000000000000
+      internalID: 3171084272116870327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_2
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1545
+        width: 504
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7207c7cbb9fd8b10800000000000000
+      internalID: 1985517595646165627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_3
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 1545
+        width: 503
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82af0926fefe6cc0800000000000000
+      internalID: -3715752309329780082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_4
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1160
+        width: 503
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d89af6d99d9191df0800000000000000
+      internalID: -209107485256078963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_5
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1160
+        width: 501
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ff7ec203ca6dab90800000000000000
+      internalID: -7229004441061523472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 1160
+        width: 500
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b2ddc97f079a9cb0800000000000000
+      internalID: -4856403155441823049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 1160
+        width: 499
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 338b4c161f6f2e760800000000000000
+      internalID: 7485817047231019059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 774
+        width: 498
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2024189abe44f6760800000000000000
+      internalID: 7453251687273284098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_9
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 774
+        width: 496
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c839c17d84aa3cc70800000000000000
+      internalID: 8990216510984983436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_10
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 774
+        width: 496
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47a03a02a69c08dd0800000000000000
+      internalID: -2485765536657241484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_11
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 774
+        width: 496
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9913f4bd467ab6c0800000000000000
+      internalID: -4126856032411248229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_12
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 388
+        width: 498
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4802b9359bd775880800000000000000
+      internalID: -8622284726652428156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_13
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 388
+        width: 499
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a279e94fc8b12f340800000000000000
+      internalID: 4896006037118555946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 388
+        width: 500
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e0364d2c54cdbe80800000000000000
+      internalID: -8161151049549860637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 388
+        width: 501
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa347f5bd1d819850800000000000000
+      internalID: 6382037305707152303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2
+        width: 503
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 401612cfd400cc400800000000000000
+      internalID: 345651606343213316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_17
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 1
+        width: 503
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f72fe6f20c4e6610800000000000000
+      internalID: 1616312891889100786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_18
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1
+        width: 504
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e232eff8f6402a840800000000000000
+      internalID: 5233750594161615662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __blue_angler_fish_02_idle_19
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 1
+        width: 506
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8f334c16758eccf0800000000000000
+      internalID: -230099788622512241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __blue_angler_fish_02_idle_18: 5233750594161615662
+      __blue_angler_fish_02_idle_2: 1985517595646165627
+      __blue_angler_fish_02_idle_12: -8622284726652428156
+      __blue_angler_fish_02_idle_15: 6382037305707152303
+      __blue_angler_fish_02_idle_7: 7485817047231019059
+      __blue_angler_fish_02_idle_11: -4126856032411248229
+      __blue_angler_fish_02_idle_19: -230099788622512241
+      __blue_angler_fish_02_idle_5: -7229004441061523472
+      __blue_angler_fish_02_idle_8: 7453251687273284098
+      __blue_angler_fish_02_idle_10: -2485765536657241484
+      __blue_angler_fish_02_idle_9: 8990216510984983436
+      __blue_angler_fish_02_idle_17: 1616312891889100786
+      __blue_angler_fish_02_idle_4: -209107485256078963
+      __blue_angler_fish_02_idle_1: 3171084272116870327
+      __blue_angler_fish_02_idle_13: 4896006037118555946
+      __blue_angler_fish_02_idle_14: -8161151049549860637
+      __blue_angler_fish_02_idle_16: 345651606343213316
+      __blue_angler_fish_02_idle_3: -3715752309329780082
+      __blue_angler_fish_02_idle_0: 4862013709041553504
+      __blue_angler_fish_02_idle_6: -4856403155441823049
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

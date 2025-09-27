@@ -1,0 +1,586 @@
+fileFormatVersion: 2
+guid: a512cbc6f5269244a9356aab66304bda
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 191610981550226387
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_0
+  - first:
+      213: 3757693182687627093
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_1
+  - first:
+      213: -8286818173983260338
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_2
+  - first:
+      213: -1677115407237161135
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_3
+  - first:
+      213: 7111913982608927584
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_4
+  - first:
+      213: -6897730142415104771
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_5
+  - first:
+      213: -20905828147826214
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_6
+  - first:
+      213: -5562390776298138924
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_7
+  - first:
+      213: -4668112703135199609
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_8
+  - first:
+      213: -8833623310002303164
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_9
+  - first:
+      213: 3696802464351279090
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_10
+  - first:
+      213: -9117511345646866854
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_11
+  - first:
+      213: -6749159272095815515
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_12
+  - first:
+      213: -8516454770823266706
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_13
+  - first:
+      213: -1388215602375321935
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_14
+  - first:
+      213: 1373980873367170066
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_15
+  - first:
+      213: 2954865918957856731
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_1
+  - first:
+      213: -8634511231280456404
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_2
+  - first:
+      213: -7530077496419531452
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_3
+  - first:
+      213: -3174109456095059943
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_4
+  - first:
+      213: 7032246667287090456
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_5
+  - first:
+      213: 1860295402837483879
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_6
+  - first:
+      213: -8219454943394195278
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_7
+  - first:
+      213: 8717264884853421117
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_8
+  - first:
+      213: -4454897450347791525
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_9
+  - first:
+      213: 3208050695874109158
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_10
+  - first:
+      213: 2542045824542220821
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_11
+  - first:
+      213: -5379745680851637712
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_12
+  - first:
+      213: 6010330419902619396
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_13
+  - first:
+      213: -3446605040364644481
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_14
+  - first:
+      213: 8184326005817719447
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_15
+  - first:
+      213: -9025364766185864741
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_16
+  - first:
+      213: -3955711631002799688
+    second: __red_seahorse_swimming_441px_by_978px_per_frame_0
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_1
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2981
+        width: 377
+        height: 928
+      alignment: 9
+      pivot: {x: 0.5900042, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd72462d5eac10920800000000000000
+      internalID: 3757693182687627093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_2
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 2979
+        width: 394
+        height: 930
+      alignment: 9
+      pivot: {x: 0.57176775, y: 0.4979731}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2d586268cd0c2880800000000000000
+      internalID: -8286818173983260338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_3
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 2977
+        width: 364
+        height: 932
+      alignment: 9
+      pivot: {x: 0.61911315, y: 0.5020228}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44540ceb96acf7790800000000000000
+      internalID: -1677115407237161135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_4
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1997
+        width: 365
+        height: 934
+      alignment: 9
+      pivot: {x: 0.6233636, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 910ee3f444c43f3d0800000000000000
+      internalID: 7111913982608927584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_5
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1995
+        width: 411
+        height: 936
+      alignment: 9
+      pivot: {x: 0.5669514, y: 0.5026725}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8155290e51f879160800000000000000
+      internalID: -6897730142415104771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_6
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1993
+        width: 367
+        height: 938
+      alignment: 9
+      pivot: {x: 0.62269133, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 761ab6700d811d910800000000000000
+      internalID: -20905828147826214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_7
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 1992
+        width: 365
+        height: 939
+      alignment: 9
+      pivot: {x: 0.6302169, y: 0.49733603}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b819ab0741aeed80800000000000000
+      internalID: -5562390776298138924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_8
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1010
+        width: 424
+        height: 943
+      alignment: 9
+      pivot: {x: 0.54719883, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d34bcaa0a32f9f870800000000000000
+      internalID: -4668112703135199609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_9
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 1011
+        width: 366
+        height: 942
+      alignment: 9
+      pivot: {x: 0.61619174, y: 0.49734452}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5bf9393f560d22c0800000000000000
+      internalID: -8833623310002303164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_10
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1013
+        width: 367
+        height: 940
+      alignment: 9
+      pivot: {x: 0.62269133, y: 0.49467748}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ee55056c19458c20800000000000000
+      internalID: 3696802464351279090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_11
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 1015
+        width: 405
+        height: 938
+      alignment: 9
+      pivot: {x: 0.5555896, y: 0.50266695}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 512aa968539274320800000000000000
+      internalID: -9117511345646866854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 39
+        width: 376
+        height: 936
+      alignment: 9
+      pivot: {x: 0.60644865, y: 0.5000002}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03a65ee6ecd4755b0800000000000000
+      internalID: -6749159272095815515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_13
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 41
+        width: 365
+        height: 934
+      alignment: 9
+      pivot: {x: 0.62336373, y: 0.49999994}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40f150d3cabf86350800000000000000
+      internalID: -8516454770823266706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_14
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 43
+        width: 394
+        height: 932
+      alignment: 9
+      pivot: {x: 0.5761889, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f779ef70af23b20d0800000000000000
+      internalID: -1388215602375321935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_15
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 45
+        width: 388
+        height: 930
+      alignment: 9
+      pivot: {x: 0.5709197, y: 0.49731025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79ab1cec321949170800000000000000
+      internalID: 1373980873367170066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_seahorse_swimming_441px_by_978px_per_frame_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2983
+        width: 365
+        height: 926
+      alignment: 9
+      pivot: {x: 0.6187865, y: 0.49796435}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b17238da3d7a19c0800000000000000
+      internalID: 191610981550226387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __red_seahorse_swimming_441px_by_978px_per_frame_9: -8833623310002303164
+      __red_seahorse_swimming_441px_by_978px_per_frame_15: 1373980873367170066
+      __red_seahorse_swimming_441px_by_978px_per_frame_13: -8516454770823266706
+      __red_seahorse_swimming_441px_by_978px_per_frame_11: -9117511345646866854
+      __red_seahorse_swimming_441px_by_978px_per_frame_3: -1677115407237161135
+      __red_seahorse_swimming_441px_by_978px_per_frame_4: 7111913982608927584
+      __red_seahorse_swimming_441px_by_978px_per_frame_1: 3757693182687627093
+      __red_seahorse_swimming_441px_by_978px_per_frame_7: -5562390776298138924
+      __red_seahorse_swimming_441px_by_978px_per_frame_8: -4668112703135199609
+      __red_seahorse_swimming_441px_by_978px_per_frame_2: -8286818173983260338
+      __red_seahorse_swimming_441px_by_978px_per_frame_14: -1388215602375321935
+      __red_seahorse_swimming_441px_by_978px_per_frame_12: -6749159272095815515
+      __red_seahorse_swimming_441px_by_978px_per_frame_0: 191610981550226387
+      __red_seahorse_swimming_441px_by_978px_per_frame_6: -20905828147826214
+      __red_seahorse_swimming_441px_by_978px_per_frame_5: -6897730142415104771
+      __red_seahorse_swimming_441px_by_978px_per_frame_10: 3696802464351279090
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

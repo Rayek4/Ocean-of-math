@@ -1,0 +1,647 @@
+fileFormatVersion: 2
+guid: 9358125b8d41c434e807d997712e7dbd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8798484309169903724
+    second: __green_angler_fish_02_idle_0
+  - first:
+      213: 2626301831677332090
+    second: __green_angler_fish_02_idle_1
+  - first:
+      213: 2399411915308089300
+    second: __green_angler_fish_02_idle_2
+  - first:
+      213: -1469106420791020618
+    second: __green_angler_fish_02_idle_3
+  - first:
+      213: -1241528003717803208
+    second: __green_angler_fish_02_idle_4
+  - first:
+      213: -1809234235111445587
+    second: __green_angler_fish_02_idle_5
+  - first:
+      213: 8110908843286449436
+    second: __green_angler_fish_02_idle_6
+  - first:
+      213: 2175803710329820288
+    second: __green_angler_fish_02_idle_7
+  - first:
+      213: 5416730158182667960
+    second: __green_angler_fish_02_idle_8
+  - first:
+      213: 1362739693695390533
+    second: __green_angler_fish_02_idle_9
+  - first:
+      213: -3481132407989196344
+    second: __green_angler_fish_02_idle_10
+  - first:
+      213: -5208866834471002966
+    second: __green_angler_fish_02_idle_11
+  - first:
+      213: 8160350166434492955
+    second: __green_angler_fish_02_idle_12
+  - first:
+      213: 7337181227183422233
+    second: __green_angler_fish_02_idle_13
+  - first:
+      213: -6906528664652863281
+    second: __green_angler_fish_02_idle_14
+  - first:
+      213: 6248642835083691141
+    second: __green_angler_fish_02_idle_15
+  - first:
+      213: 6639134537349468285
+    second: __green_angler_fish_02_idle_16
+  - first:
+      213: 5927080905299585981
+    second: __green_angler_fish_02_idle_17
+  - first:
+      213: -3869256593306285852
+    second: __green_angler_fish_02_idle_18
+  - first:
+      213: 4867469143770753470
+    second: __green_angler_fish_02_idle_19
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1545
+        width: 506
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c689be1ecde7a1a70800000000000000
+      internalID: 8798484309169903724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_1
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 1545
+        width: 506
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7ac516e99f727420800000000000000
+      internalID: 2626301831677332090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_2
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1545
+        width: 504
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4df37c1ac6c6c4120800000000000000
+      internalID: 2399411915308089300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_3
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 1545
+        width: 503
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b371837e7fac9be0800000000000000
+      internalID: -1469106420791020618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_4
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1160
+        width: 503
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83353b7cbd435cee0800000000000000
+      internalID: -1241528003717803208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_5
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1160
+        width: 501
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dabe4b48c0f44e6e0800000000000000
+      internalID: -1809234235111445587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 1160
+        width: 500
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1dc9a99e9cbf8070800000000000000
+      internalID: 8110908843286449436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 1160
+        width: 499
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0849f2752f1023e10800000000000000
+      internalID: 2175803710329820288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 774
+        width: 498
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b69f9a31671c2b40800000000000000
+      internalID: 5416730158182667960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_9
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 774
+        width: 496
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 543d904088c69e210800000000000000
+      internalID: 1362739693695390533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_10
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 774
+        width: 496
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c924bdc48880bfc0800000000000000
+      internalID: -3481132407989196344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_11
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 774
+        width: 496
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aacda09363366b7b0800000000000000
+      internalID: -5208866834471002966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_12
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 388
+        width: 498
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b12b021bd336f3170800000000000000
+      internalID: 8160350166434492955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_13
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 388
+        width: 499
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91bbeeab377e2d560800000000000000
+      internalID: 7337181227183422233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 388
+        width: 500
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc8205895c41720a0800000000000000
+      internalID: -6906528664652863281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 388
+        width: 501
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58404714d83a7b650800000000000000
+      internalID: 6248642835083691141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2
+        width: 503
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d701eb2afa1f22c50800000000000000
+      internalID: 6639134537349468285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_17
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 1
+        width: 503
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbbe16b2ea8314250800000000000000
+      internalID: 5927080905299585981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_18
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1
+        width: 504
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e8042be0a3ad4ac0800000000000000
+      internalID: -3869256593306285852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __green_angler_fish_02_idle_19
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 1
+        width: 506
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb961a5b569bc8340800000000000000
+      internalID: 4867469143770753470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __green_angler_fish_02_idle_2: 2399411915308089300
+      __green_angler_fish_02_idle_9: 1362739693695390533
+      __green_angler_fish_02_idle_18: -3869256593306285852
+      __green_angler_fish_02_idle_14: -6906528664652863281
+      __green_angler_fish_02_idle_16: 6639134537349468285
+      __green_angler_fish_02_idle_1: 2626301831677332090
+      __green_angler_fish_02_idle_15: 6248642835083691141
+      __green_angler_fish_02_idle_7: 2175803710329820288
+      __green_angler_fish_02_idle_11: -5208866834471002966
+      __green_angler_fish_02_idle_13: 7337181227183422233
+      __green_angler_fish_02_idle_6: 8110908843286449436
+      __green_angler_fish_02_idle_8: 5416730158182667960
+      __green_angler_fish_02_idle_0: 8798484309169903724
+      __green_angler_fish_02_idle_10: -3481132407989196344
+      __green_angler_fish_02_idle_12: 8160350166434492955
+      __green_angler_fish_02_idle_3: -1469106420791020618
+      __green_angler_fish_02_idle_5: -1809234235111445587
+      __green_angler_fish_02_idle_19: 4867469143770753470
+      __green_angler_fish_02_idle_4: -1241528003717803208
+      __green_angler_fish_02_idle_17: 5927080905299585981
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

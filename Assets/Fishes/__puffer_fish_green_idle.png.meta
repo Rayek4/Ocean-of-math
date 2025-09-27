@@ -1,0 +1,664 @@
+fileFormatVersion: 2
+guid: e90df190eecbe484181ad70258a151da
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6219915779600403108
+    second: __puffer_fish_green_idle_0
+  - first:
+      213: -2049227993452195834
+    second: __puffer_fish_green_idle_1
+  - first:
+      213: 7258985130565569963
+    second: __puffer_fish_green_idle_2
+  - first:
+      213: -7426851179337216566
+    second: __puffer_fish_green_idle_3
+  - first:
+      213: 3983585624062416395
+    second: __puffer_fish_green_idle_4
+  - first:
+      213: 6642090346992846821
+    second: __puffer_fish_green_idle_5
+  - first:
+      213: 6024181031107133459
+    second: __puffer_fish_green_idle_6
+  - first:
+      213: 2860635702227151256
+    second: __puffer_fish_green_idle_7
+  - first:
+      213: -9017479155836891314
+    second: __puffer_fish_green_idle_8
+  - first:
+      213: -2718520681626782298
+    second: __puffer_fish_green_idle_9
+  - first:
+      213: 9134852387691569465
+    second: __puffer_fish_green_idle_10
+  - first:
+      213: 5410744002890687370
+    second: __puffer_fish_green_idle_11
+  - first:
+      213: 7953997798062923721
+    second: __puffer_fish_green_idle_12
+  - first:
+      213: 5126529395982522708
+    second: __puffer_fish_green_idle_13
+  - first:
+      213: -7509836293645280548
+    second: __puffer_fish_green_idle_14
+  - first:
+      213: 4783109184279111005
+    second: __puffer_fish_green_idle_15
+  - first:
+      213: -3718728260867410410
+    second: __puffer_fish_green_idle_16
+  - first:
+      213: -437915824064551064
+    second: __puffer_fish_green_idle_17
+  - first:
+      213: -3362491123003517885
+    second: __puffer_fish_green_idle_18
+  - first:
+      213: 1669914098434015958
+    second: __puffer_fish_green_idle_18
+  - first:
+      213: -4757296414557353658
+    second: __puffer_fish_green_idle_1
+  - first:
+      213: -4168875360642425666
+    second: __puffer_fish_green_idle_2
+  - first:
+      213: 5182733610531970838
+    second: __puffer_fish_green_idle_3
+  - first:
+      213: 981640769150287721
+    second: __puffer_fish_green_idle_4
+  - first:
+      213: -11517904590808295
+    second: __puffer_fish_green_idle_5
+  - first:
+      213: 6990101560313525027
+    second: __puffer_fish_green_idle_6
+  - first:
+      213: 7200612798194567565
+    second: __puffer_fish_green_idle_7
+  - first:
+      213: 4931666500753708932
+    second: __puffer_fish_green_idle_8
+  - first:
+      213: 4347357716266711814
+    second: __puffer_fish_green_idle_9
+  - first:
+      213: -4485566062877931921
+    second: __puffer_fish_green_idle_10
+  - first:
+      213: -3901708367123937246
+    second: __puffer_fish_green_idle_11
+  - first:
+      213: -1160599699408404088
+    second: __puffer_fish_green_idle_12
+  - first:
+      213: 3598023747900305647
+    second: __puffer_fish_green_idle_13
+  - first:
+      213: -2601913207114845605
+    second: __puffer_fish_green_idle_14
+  - first:
+      213: -2743070521353690595
+    second: __puffer_fish_green_idle_15
+  - first:
+      213: -6992821035878637722
+    second: __puffer_fish_green_idle_16
+  - first:
+      213: 8723080559060271744
+    second: __puffer_fish_green_idle_17
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_0
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 2906
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5532109d8b6ea9a0800000000000000
+      internalID: -6219915779600403108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_18
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 141
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d28392660abc2710800000000000000
+      internalID: -3362491123003517885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2906
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 649c11fbd10bafdb0800000000000000
+      internalID: -2049227993452195834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_2
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 2906
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebc970872fd2526c0800000000000000
+      internalID: 7258985130565569963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_3
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 2906
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61f5c3d62c4cce740800000000000000
+      internalID: -7426851179337216566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_4
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 2212
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96f7e3e141d7f9d00800000000000000
+      internalID: 3983585624062416395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 2212
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91bde4cd68417dff0800000000000000
+      internalID: 6642090346992846821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_6
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 2212
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 323346e7554d10160800000000000000
+      internalID: 6024181031107133459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_7
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2212
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d89c4818037bde360800000000000000
+      internalID: 2860635702227151256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_8
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1521
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4875e18ad8cc07440800000000000000
+      internalID: -9017479155836891314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_9
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1521
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60b71a54fcae45c30800000000000000
+      internalID: -2718520681626782298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_10
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1521
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f660d9d6e6110c1c0800000000000000
+      internalID: 9134852387691569465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_11
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 1521
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 228886889e85ad9c0800000000000000
+      internalID: 5410744002890687370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_12
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 830
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8814656f8b8b4efe0800000000000000
+      internalID: 7953997798062923721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_13
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 830
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe0740b198fbee130800000000000000
+      internalID: 5126529395982522708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_14
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 830
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b52b58149b524ebd0800000000000000
+      internalID: -7509836293645280548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 830
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d122edce4e7aee9d0800000000000000
+      internalID: 4783109184279111005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 141
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66f1392415284fe90800000000000000
+      internalID: -3718728260867410410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __puffer_fish_green_idle_17
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 141
+        width: 700
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08247e53d8b9e0970800000000000000
+      internalID: -437915824064551064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __puffer_fish_green_idle_0: -6219915779600403108
+      __puffer_fish_green_idle_12: 7953997798062923721
+      __puffer_fish_green_idle_1: -2049227993452195834
+      __puffer_fish_green_idle_13: 5126529395982522708
+      __puffer_fish_green_idle_8: -9017479155836891314
+      __puffer_fish_green_idle_7: 2860635702227151256
+      __puffer_fish_green_idle_14: -7509836293645280548
+      __puffer_fish_green_idle_10: 9134852387691569465
+      __puffer_fish_green_idle_15: 4783109184279111005
+      __puffer_fish_green_idle_9: -2718520681626782298
+      __puffer_fish_green_idle_4: 3983585624062416395
+      __puffer_fish_green_idle_18: -3362491123003517885
+      __puffer_fish_green_idle_5: 6642090346992846821
+      __puffer_fish_green_idle_3: -7426851179337216566
+      __puffer_fish_green_idle_16: -3718728260867410410
+      __puffer_fish_green_idle_17: -437915824064551064
+      __puffer_fish_green_idle_6: 6024181031107133459
+      __puffer_fish_green_idle_2: 7258985130565569963
+      __puffer_fish_green_idle_11: 5410744002890687370
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

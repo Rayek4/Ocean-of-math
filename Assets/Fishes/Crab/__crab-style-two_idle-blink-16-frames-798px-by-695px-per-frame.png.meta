@@ -1,0 +1,547 @@
+fileFormatVersion: 2
+guid: e7ea6feabe6c6904c8e5fe71fda7c97e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8597470624194971370
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_0
+  - first:
+      213: -6927246280220341760
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_1
+  - first:
+      213: -1052080724498549504
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_2
+  - first:
+      213: -6607883630848627747
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_3
+  - first:
+      213: 7962301176459522094
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_4
+  - first:
+      213: 3416264920512515209
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_5
+  - first:
+      213: -5305074653491678423
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_6
+  - first:
+      213: -3910970052953112641
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_7
+  - first:
+      213: 5721886379963876929
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_8
+  - first:
+      213: -7360911783309110481
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_9
+  - first:
+      213: -1134749867594639964
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_10
+  - first:
+      213: 8137685998083170139
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_11
+  - first:
+      213: -5788967823191268820
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_12
+  - first:
+      213: 709788645643561757
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_13
+  - first:
+      213: 658332834737857663
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_14
+  - first:
+      213: 950107317370234252
+    second: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_15
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 2098
+        width: 697
+        height: 653
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 619b006c406afa880800000000000000
+      internalID: -8597470624194971370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_1
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 2097
+        width: 696
+        height: 652
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00a02d3d53a7ddf90800000000000000
+      internalID: -6927246280220341760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_2
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 2097
+        width: 697
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0057a3db7224661f0800000000000000
+      internalID: -1052080724498549504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_3
+      rect:
+        serializedVersion: 2
+        x: 2424
+        y: 2097
+        width: 697
+        height: 643
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb262a09d41c44a0800000000000000
+      internalID: -6607883630848627747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1402
+        width: 695
+        height: 640
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e207b81ebb6cf7e60800000000000000
+      internalID: 7962301176459522094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_5
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1402
+        width: 696
+        height: 635
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98cc6c558d2096f20800000000000000
+      internalID: 3416264920512515209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_6
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 1402
+        width: 697
+        height: 632
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92333bbc5b69066b0800000000000000
+      internalID: -5305074653491678423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_7
+      rect:
+        serializedVersion: 2
+        x: 2424
+        y: 1402
+        width: 696
+        height: 628
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbff982457179b9c0800000000000000
+      internalID: -3910970052953112641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_8
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 708
+        width: 696
+        height: 622
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14684e2c859386f40800000000000000
+      internalID: 5721886379963876929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_9
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 708
+        width: 695
+        height: 625
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f239fdc9bb9c8d990800000000000000
+      internalID: -7360911783309110481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_10
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 707
+        width: 697
+        height: 631
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a59911f10f8040f0800000000000000
+      internalID: -1134749867594639964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_11
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 707
+        width: 696
+        height: 635
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5fda69cc4edee070800000000000000
+      internalID: 8137685998083170139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_12
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 12
+        width: 696
+        height: 639
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c22a482af6479afa0800000000000000
+      internalID: -5788967823191268820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_13
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 12
+        width: 697
+        height: 643
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ba039330da9d900800000000000000
+      internalID: 709788645643561757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_14
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 12
+        width: 698
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f74a686a93ed22900800000000000000
+      internalID: 658332834737857663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_15
+      rect:
+        serializedVersion: 2
+        x: 2421
+        y: 12
+        width: 697
+        height: 649
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c852a5e32957f2d00800000000000000
+      internalID: 950107317370234252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_7: -3910970052953112641
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_5: 3416264920512515209
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_6: -5305074653491678423
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_1: -6927246280220341760
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_2: -1052080724498549504
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_4: 7962301176459522094
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_8: 5721886379963876929
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_0: -8597470624194971370
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_15: 950107317370234252
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_9: -7360911783309110481
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_10: -1134749867594639964
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_14: 658332834737857663
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_13: 709788645643561757
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_3: -6607883630848627747
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_12: -5788967823191268820
+      __crab-style-two_idle-blink-16-frames-798px-by-695px-per-frame_11: 8137685998083170139
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

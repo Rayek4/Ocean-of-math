@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 57e1c2508e3857c46a2164b068473c4c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7872409353982583540
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_0
+  - first:
+      213: -3524967742473603170
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_1
+  - first:
+      213: 5236586285812412806
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_2
+  - first:
+      213: -8597592806146321122
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_3
+  - first:
+      213: 7266513504911058201
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_4
+  - first:
+      213: 4392918641788139022
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_5
+  - first:
+      213: 2519187041818864685
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_6
+  - first:
+      213: 42051276729130252
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_7
+  - first:
+      213: 4585170290521652207
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_8
+  - first:
+      213: 3302566578091502263
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_9
+  - first:
+      213: -2866659091705741279
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_10
+  - first:
+      213: -1575726948075193440
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_11
+  - first:
+      213: -5428463671320205898
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_12
+  - first:
+      213: -7877463485126078128
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_13
+  - first:
+      213: 1287211889391157246
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_14
+  - first:
+      213: 8183132000573799004
+    second: octopus-spritesheet-swim-action_795px-by_979px_per_frame_15
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_0
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 2948
+        width: 457
+        height: 877
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0dd76107659fb290800000000000000
+      internalID: -7872409353982583540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_1
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 2940
+        width: 495
+        height: 891
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e977629a38cc41fc0800000000000000
+      internalID: -3524967742473603170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_2
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 2999
+        width: 564
+        height: 838
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 681f7897b771ca840800000000000000
+      internalID: 5236586285812412806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_3
+      rect:
+        serializedVersion: 2
+        x: 2493
+        y: 3007
+        width: 596
+        height: 835
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e15d13215e63fa880800000000000000
+      internalID: -8597592806146321122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_4
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 2135
+        width: 627
+        height: 734
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9156dc77887d7d460800000000000000
+      internalID: 7266513504911058201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_5
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 2144
+        width: 668
+        height: 731
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0639f2ea38c6fc30800000000000000
+      internalID: 4392918641788139022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_6
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 2177
+        width: 657
+        height: 704
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2c616e6443f5f220800000000000000
+      internalID: 2519187041818864685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_7
+      rect:
+        serializedVersion: 2
+        x: 2447
+        y: 2227
+        width: 680
+        height: 659
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0d9ac3d965659000800000000000000
+      internalID: 42051276729130252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_8
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1261
+        width: 688
+        height: 652
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: febb731061cc1af30800000000000000
+      internalID: 4585170290521652207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_9
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1186
+        width: 728
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7baa8361ec215dd20800000000000000
+      internalID: 3302566578091502263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_10
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 1169
+        width: 677
+        height: 734
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1204cba8eb49738d0800000000000000
+      internalID: -2866659091705741279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_11
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 1064
+        width: 652
+        height: 834
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0abb7f470b4e12ae0800000000000000
+      internalID: -1575726948075193440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_12
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 68
+        width: 566
+        height: 845
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b5a8da5d093aa4b0800000000000000
+      internalID: -5428463671320205898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_13
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 1
+        width: 479
+        height: 906
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05113f562b0ada290800000000000000
+      internalID: -7877463485126078128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_14
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 9
+        width: 428
+        height: 893
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: effb1d9b4681dd110800000000000000
+      internalID: 1287211889391157246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: octopus-spritesheet-swim-action_795px-by_979px_per_frame_15
+      rect:
+        serializedVersion: 2
+        x: 2485
+        y: 64
+        width: 430
+        height: 832
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a355cc233509170800000000000000
+      internalID: 8183132000573799004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_6: 2519187041818864685
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_12: -5428463671320205898
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_8: 4585170290521652207
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_10: -2866659091705741279
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_14: 1287211889391157246
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_5: 4392918641788139022
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_15: 8183132000573799004
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_2: 5236586285812412806
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_9: 3302566578091502263
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_0: -7872409353982583540
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_11: -1575726948075193440
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_7: 42051276729130252
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_1: -3524967742473603170
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_13: -7877463485126078128
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_3: -8597592806146321122
+      octopus-spritesheet-swim-action_795px-by_979px_per_frame_4: 7266513504911058201
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

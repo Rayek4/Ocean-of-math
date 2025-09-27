@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: eb167ce55db17164893414209a8f7ff9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5762823373259378054
+    second: __red_angler_fish_swim_0
+  - first:
+      213: 8609291881995839502
+    second: __red_angler_fish_swim_1
+  - first:
+      213: -3025074987915132437
+    second: __red_angler_fish_swim_2
+  - first:
+      213: -1447677232114781705
+    second: __red_angler_fish_swim_3
+  - first:
+      213: 915915043377019456
+    second: __red_angler_fish_swim_4
+  - first:
+      213: -5685858679080394480
+    second: __red_angler_fish_swim_5
+  - first:
+      213: -809231411951938031
+    second: __red_angler_fish_swim_6
+  - first:
+      213: 6485725965673063457
+    second: __red_angler_fish_swim_7
+  - first:
+      213: -7495639247655868871
+    second: __red_angler_fish_swim_8
+  - first:
+      213: -3288991509405934246
+    second: __red_angler_fish_swim_9
+  - first:
+      213: -7636436680230135264
+    second: __red_angler_fish_swim_10
+  - first:
+      213: -5346479306376787342
+    second: __red_angler_fish_swim_11
+  - first:
+      213: 2656142780898173932
+    second: __red_angler_fish_swim_12
+  - first:
+      213: 6894933898377137801
+    second: __red_angler_fish_swim_13
+  - first:
+      213: -9138479830463438574
+    second: __red_angler_fish_swim_14
+  - first:
+      213: 2648048532450613584
+    second: __red_angler_fish_swim_15
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1459
+        width: 623
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68d81724359a9ff40800000000000000
+      internalID: 5762823373259378054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_1
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1459
+        width: 613
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e08240a4a595a7770800000000000000
+      internalID: 8609291881995839502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_2
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 1460
+        width: 603
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be146667356c406d0800000000000000
+      internalID: -3025074987915132437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_3
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 1460
+        width: 593
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f1b06e3a31d8ebe0800000000000000
+      internalID: -1447677232114781705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1011
+        width: 587
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04a7ce411ebf5bc00800000000000000
+      internalID: 915915043377019456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_5
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1011
+        width: 577
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 011675608a5c711b0800000000000000
+      internalID: -5685858679080394480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_6
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1011
+        width: 571
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 116548d715805c4f0800000000000000
+      internalID: -809231411951938031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_7
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 1011
+        width: 577
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1246876276de10a50800000000000000
+      internalID: 6485725965673063457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 561
+        width: 591
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 936eefe51d32af790800000000000000
+      internalID: -7495639247655868871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_9
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 560
+        width: 607
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5d5594e5a72b52d0800000000000000
+      internalID: -3288991509405934246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_10
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 560
+        width: 618
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02a9e158c4de50690800000000000000
+      internalID: -7636436680230135264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_11
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 559
+        width: 613
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27a4f60d56d7dc5b0800000000000000
+      internalID: -5346479306376787342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 108
+        width: 603
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce3672059c38cd420800000000000000
+      internalID: 2656142780898173932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_13
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 107
+        width: 597
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98e819289d9bfaf50800000000000000
+      internalID: 6894933898377137801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_14
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 107
+        width: 583
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 211a72e03099d2180800000000000000
+      internalID: -9138479830463438574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __red_angler_fish_swim_15
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 107
+        width: 595
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05996bc3c12cfb420800000000000000
+      internalID: 2648048532450613584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      __red_angler_fish_swim_11: -5346479306376787342
+      __red_angler_fish_swim_7: 6485725965673063457
+      __red_angler_fish_swim_15: 2648048532450613584
+      __red_angler_fish_swim_2: -3025074987915132437
+      __red_angler_fish_swim_12: 2656142780898173932
+      __red_angler_fish_swim_5: -5685858679080394480
+      __red_angler_fish_swim_6: -809231411951938031
+      __red_angler_fish_swim_1: 8609291881995839502
+      __red_angler_fish_swim_0: 5762823373259378054
+      __red_angler_fish_swim_3: -1447677232114781705
+      __red_angler_fish_swim_13: 6894933898377137801
+      __red_angler_fish_swim_8: -7495639247655868871
+      __red_angler_fish_swim_10: -7636436680230135264
+      __red_angler_fish_swim_4: 915915043377019456
+      __red_angler_fish_swim_14: -9138479830463438574
+      __red_angler_fish_swim_9: -3288991509405934246
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
