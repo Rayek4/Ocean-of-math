@@ -22,6 +22,7 @@ https://play.google.com/store/apps/details?id=com.Harpalyke.OceanOfMath
   <img src="docs/screenshot4.png" width="280">
 </p>
 
+[![Watch the video](docs/screenshot5.png)](https://youtu.be/M5UNbP6-xXk)
 
 ---
 
