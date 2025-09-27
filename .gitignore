@@ -52,3 +52,22 @@ Thumbs.db
 *_DoNotShip*/
 *_dontship*/
 *.symbols.zip
+
+cat >> .gitignore << 'EOF'
+
+# Local/IDE
+.vs/
+.vscode/
+.vsconfig
+.utmp/
+*.tmp
+
+# Exports / recordings / mapping files
+APKs/
+Recordings/
+*_mapping.txt
+mapping.txt
+EOF
+
+git add .gitignore
+git commit -m "chore: expand .gitignore for local & build outputs"

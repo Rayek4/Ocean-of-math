@@ -1,0 +1,274 @@
+# ===== Unity basics =====
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+*.unitypackage
+
+# ===== Android/Gradle =====
+.gradle/
+build/
+**/gradle/
+**/build/
+local.properties
+.cxx/
+
+# ===== Binaries (don’t commit builds) =====
+*.apk
+*.aab
+*.zip
+*.symbols.zip
+*.exe
+*.dll
+
+# ===== Secrets (very important!) =====
+*.keystore
+*.jks
+key.properties
+google-services.json
+serviceAccount.json
+.env
+.env.*
+
+# ===== IDE/Editor =====
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db# ===== Unity basics =====
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+*.unitypackage
+
+# ===== Android/Gradle =====
+.gradle/
+build/
+**/gradle/
+**/build/
+local.properties
+.cxx/
+
+# ===== Binaries (don’t commit builds) =====
+*.apk
+*.aab
+*.zip
+*.symbols.zip
+*.exe
+*.dll
+
+# ===== Secrets (very important!) =====
+*.keystore
+*.jks
+key.properties
+google-services.json
+serviceAcc# ===== Unity basics =====
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+*.unitypackage
+
+# ===== Android/Gradle =====
+.gradle/
+build/
+**/gradle/
+**/build/
+local.properties
+.cxx/
+
+# ===== Binaries (don’t commit builds) =====
+*.apk
+*.aab
+*.zip
+*.symbols.zip
+*.exe
+*.dll
+
+# ===== Secrets (very important!) =====
+*.keystore
+*.jks
+key.properties
+google-services.json
+serviceAccount.json
+.env
+.env.*
+
+# ===== IDE/Editor =====
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db# ===== Unity basics =====
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+*.unitypackage
+
+# ===== Android/Gradle =====
+.gradle/
+build/
+**/gradle/
+**/build/
+local.properties
+.cxx/
+
+# ===== Binaries (don’t commit builds) =====
+*.apk
+*.aab
+*.zip
+*.symbols.zip
+*.exe
+*.dll
+
+# ===== Secrets (very important!) =====
+*.keystore
+*.jks
+key.properties
+google-services.json
+serviceAccount.json
+.env
+.env.*
+
+# ===== IDE/Editor =====
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db# ===== Unity basics =====
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+*.unitypackage
+
+# ===== Android/Gradle =====
+.gradle/
+build/
+**/gradle/
+**/build/
+local.properties
+.cxx/
+
+# ===== Binaries (don’t commit builds) =====
+*.apk
+*.aab
+*.zip
+*.symbols.zip
+*.exe
+*.dll
+
+# ===== Secrets (very important!) =====
+*.keystore
+*.jks
+key.properties
+google-services.json
+serviceAccount.json
+.env
+.env.*
+
+# ===== IDE/Editor =====
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db# ===== Unity basics =====
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+*.unitypackage
+
+# ===== Android/Gradle =====
+.gradle/
+build/
+**/gradle/
+**/build/
+local.properties
+.cxx/
+
+# ===== Binaries (don’t commit builds) =====
+*.apk
+*.aab
+*.zip
+*.symbols.zip
+*.exe
+*.dll
+
+# ===== Secrets (very important!) =====
+*.keystore
+*.jks
+key.properties
+google-services.json
+serviceAccount.json
+.env
+.env.*
+
+# ===== IDE/Editor =====
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.user===== Unity basics =====
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+*.unitypackage
+
+# ===== Android/Gradle =====
+.gradle/
+build/
+**/gradle/
+**
